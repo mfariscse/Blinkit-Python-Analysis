@@ -10,7 +10,6 @@ This repository contains an end-to-end sales data analysis for Blinkit retail ou
 - [Installation](#installation)
 - [Usage](#usage)
 - [Contributing](#contributing)
-- [License](#license)
 
 ## Project Description
 
@@ -59,6 +58,3 @@ Run all notebook cells sequentially for EDA and report generation.
 
 Pull requests and feedback are welcome for improvements, additional datasets, or advanced analytics (e.g., predictive modeling).
 
-## License
-
-Distributed under the MIT License. See `LICENSE` for more information.
